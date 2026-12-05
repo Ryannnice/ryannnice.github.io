@@ -239,6 +239,6 @@
     <rect x="400" y="56" width="10" height="10" rx="2" fill="#aceebb" data-date="2026-12-02" data-count="8" data-level="1" />
     <rect x="400" y="68" width="10" height="10" rx="2" fill="#aceebb" data-date="2026-12-03" data-count="6" data-level="1" />
     <rect x="400" y="80" width="10" height="10" rx="2" fill="#aceebb" data-date="2026-12-04" data-count="5" data-level="1" />
-    <rect x="400" y="92" width="10" height="10" rx="2" fill="#eff2f5" data-date="2026-12-05" data-count="0" data-level="0" />
+    <rect x="400" y="92" width="10" height="10" rx="2" fill="#aceebb" data-date="2026-12-05" data-count="3" data-level="1" />
   </g>
 </svg>
